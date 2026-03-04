@@ -1,0 +1,42 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color:#f6c7c7 ;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #fd94b4;
+    color: #f12b6b;
+    text-align: center;
+    padding: 20px;
+	border-radius: 10px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #f12b6b;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 30px;
+	color: #f12b6b;
+}
+
+footer {
+    background-color: #fd94b4;
+    color: #f12b6b;
+    text-align: center;
+    padding: 10px;
+	border-radius: 10px;
+}
